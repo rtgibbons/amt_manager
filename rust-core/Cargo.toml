@@ -46,7 +46,7 @@ once_cell = "1.21.4"
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
 
 [dependencies.rand]
-version = "0.9"
+version = "0.10"
 features = ["std", "std_rng"]
 
 # Preserve the existing native TLS backend and OS credential store on
