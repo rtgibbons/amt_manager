@@ -21,7 +21,7 @@ amt_manager-core = { path = "../rust-core" }
 aes-gcm = { version = "0.10", features = ["std"] }
 base64 = "0.22"
 hex = "0.4"
-rand = "0.9"
+rand = "0.10"
 
 # TLS termination (always on; see load_tls_identity)
 rcgen = "0.13"

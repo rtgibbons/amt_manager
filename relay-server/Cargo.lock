@@ -113,7 +113,7 @@ dependencies = [
  "futures-util",
  "hex",
  "hyper-util",
- "rand 0.9.5",
+ "rand 0.10.5",
  "rcgen",
  "reqwest",
  "rusqlite",
